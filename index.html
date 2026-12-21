@@ -397,6 +397,8 @@ function update(dt,t,night,s,w){
   birds=birds.filter(b=>b.x>-50&&b.x<VW+50&&b.y>-40);
   const kind=w==='fall'?(s===0?'snow':'rain'):s===3?'leaf':s===1?'petal':s===0?'flake':'mote';
   const want={snow:130,rain:140,leaf:7,petal:12,flake:12,mote:8}[kind];
+  /* first frame: the weather is already falling all over the view */
+  if(!parts.length)for(let i=0;i<want;i++)parts.push({k:kind,x:R(0,VW),y:kind==='mote'?R(300,850):R(0,VH),s:R(.5,1.4),p:R(0,7),c:pick(['#c2631f','#a8401f','#d59a2c','#8c5a26'])});
   if(parts.length<want&&Math.random()<.9)for(let i=0;i<3&&parts.length<want;i++)parts.push({k:kind,x:R(0,VW),y:kind==='mote'?R(300,850):R(-200,0),s:R(.5,1.4),p:R(0,7),c:pick(['#c2631f','#a8401f','#d59a2c','#8c5a26'])});
   const wind=Math.sin(t*.13)*18+Math.sin(t*.31)*9;
   for(const p of parts){
