@@ -1,0 +1,16 @@
+{
+  "name": "The Window",
+  "description": "A calm view through a window in Kungsbacka, Sweden: birds, slow traffic and people walking their dogs, with real time of day and season.",
+  "tagline": "a calm view of Kungsbacka",
+  "url": "https://marcusmedina.github.io/Kungsbacka-window/",
+  "languages": [
+    "en",
+    "sv"
+  ],
+  "schema_type": "WebApplication",
+  "category": "GameApplication",
+  "emoji": "🪟",
+  "bg": "#1B1518",
+  "fg": "#E8DDD0",
+  "keywords": "meditation, relaxing, window view, Kungsbacka, ambient, canvas"
+}

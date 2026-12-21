@@ -13,4 +13,6 @@ Open `index.html` in a browser. Planned work is in [BACKLOG.md](BACKLOG.md) (Swe
 
 [MIT](LICENSE)
 
-**Live:** https://marcusmedina.github.io/Kungsbacka-window/
+Play it: https://marcusmedina.github.io/Kungsbacka-window/
+
+☕ [Buy me a coffee](https://ko-fi.com/marcusmedina)
