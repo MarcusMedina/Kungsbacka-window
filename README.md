@@ -12,3 +12,5 @@ Open `index.html` in a browser. Planned work is in [BACKLOG.md](BACKLOG.md) (Swe
 ## License
 
 [MIT](LICENSE)
+
+**Live:** https://marcusmedina.github.io/Kungsbacka-window/
