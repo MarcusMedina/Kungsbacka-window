@@ -8,3 +8,7 @@ A calm view through an apartment window. Birds land in a tree, cars pass, people
 - One HTML file, canvas 2D, no dependencies, no tracking.
 
 Open `index.html` in a browser. Planned work is in [BACKLOG.md](BACKLOG.md) (Swedish).
+
+## License
+
+[MIT](LICENSE)
