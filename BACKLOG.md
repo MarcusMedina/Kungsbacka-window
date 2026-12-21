@@ -52,6 +52,25 @@ Källa: `index.html` (en fil, canvas 2D, inga bibliotek).
 - [ ] Spara en favoritvy (seed i URL:ens hash).
 - [ ] Vågor som rullar in på stranden.
 
+## Egna foton från Kungsbacka
+Fotot ersätter bara bakgrunden (ovanför y≈560 av 900). Väg, träd, människor, väder och ljus ritas fortfarande i kod.
+
+Fotografera
+- [ ] Liggande, rakt mot motivet, gärna från andra våningen, horisonten ungefär i höjd med dagens.
+- [ ] Mulet dagsljus utan hårda skuggor. Samma plats per årstid om det går.
+
+Förbered (offline-skript, `tools/prepare_view.py`)
+- [ ] Ta bort all EXIF (särskilt GPS) innan något committas. Originalen läggs aldrig i repot.
+- [ ] Inga igenkännbara personer, registreringsskyltar eller insyn i någons fönster.
+- [ ] Gör himlen transparent (PNG), så att dag, natt och väder fungerar.
+- [ ] Skala till cirka 2000 px bredd.
+
+I appen
+- [ ] `views/<namn>/<årstid>.png` och `views.json` (horisont, fokuspunkt för mobilbeskärning, fönster som lyser på natten).
+- [ ] Kör fotot genom `paintOver()` så att stilen matchar, med reglerbar styrka.
+- [ ] Blanda fotovyer med de ritade vid slumpningen; saknad årstid faller tillbaka på ritad vy.
+- [ ] Testa via lokal server (`python3 -m http.server`): på `file://` stoppar webbläsaren `getImageData()` för bilder.
+
 ## Teststrategi
 - [ ] Gör klocka och slump injicerbara (`?t=2026-07-01T14:00&seed=1`).
 - [ ] Enhetstest för solhöjd: midsommar och midvinter i Kungsbacka.
